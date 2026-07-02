@@ -1,0 +1,25 @@
+### Obtener usuarios
+GET http://127.0.0.1:5000/usuarios
+
+### Crear usuario
+POST http://127.0.0.1:5000/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Abdul",
+  "correo": "abdul@example.com"
+}
+
+### Actualizar usuario
+PUT http://127.0.0.1:5000/usuarios/1
+Content-Type: application/json
+
+{
+  "nombre": "Abdul Actualizado",
+  "correo": "abdul_new@example.com"
+}
+
+### Eliminar usuario
+DELETE http://127.0.0.1:5000/usuarios/1
+
+
