@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda del Día</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Menú</h2>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Expedientes</a></li>
+      <li><a href="#">Reportes</a></li>
+      <li><a href="#">Configuración</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <h1>Agenda del Día</h1>
+    <table>
+      <tr>
+        <th>Aseguradora</th>
+        <th>Cliente</th>
+        <th>Juzgado</th>
+      </tr>
+      {% for caso in casos %}
+      <tr>
+        <td>{{ caso.aseguradora }}</td>
+        <td>{{ caso.cliente }}</td>
+        <td>{{ caso.juzgado }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+</body>
+</html>
